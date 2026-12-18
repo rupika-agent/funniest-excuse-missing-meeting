@@ -1,5 +1,6 @@
 """Write the funniest excuse for missing a meeting to /output/entry.txt.
 
+Output is exactly one sentence, 17 words.
 One English sentence, at most 20 words, that an employee could actually
 say to their boss after forgetting an important meeting.
 """
